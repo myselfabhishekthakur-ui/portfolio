@@ -569,6 +569,25 @@ export const projects: Project[] = [
     ],
     roadmap: ["Direct consultant chat support via dashboard integrations.", "University admission fee payment tracking widgets."],
   },
+  {
+    name: "Family Safety (Harbor)",
+    category: "Full Stack · Family Safety",
+    blurb: "A family-safety alert prototype with opt-in voice detection and trusted circles.",
+    role: "Full Stack Developer",
+    timeline: "Prototype",
+    demo: "https://family-safety-ochre.vercel.app",
+    images: [],
+    stats: [{ value: "Opt-in", label: "Voice Guard" }, { value: "In-app", label: "Alerts" }, { value: "Test mode", label: "Simulated Calls" }],
+    overview: "Harbor is a family-safety alert prototype with opt-in browser voice detection, authenticated family circles, persistent in-app alerts and simulated test-mode calls. It is not a reliable emergency service or real dispatch.",
+    problem: "Explores a way for family members to share alerts within a trusted circle while keeping voice detection opt-in.",
+    features: [{ title: "Voice Guard", description: "Opt-in browser voice detection." }, { title: "Family Circles", description: "Authenticated circles connect family members for alerts." }, { title: "In-App Alerts", description: "Persistent notifications surface alerts to members." }, { title: "Test Calls", description: "Calls are simulated in test mode; real calls require a provider." }],
+    tech: { frontend: ["React", "Next.js"], backend: ["Node.js"], database: ["PostgreSQL"] },
+    challenges: [],
+    learnings: [],
+    roadmap: [],
+    isPersonal: true,
+
+  }
 ];
 
 // Devicon CDN slugs. Unknown icons fall back to a lettered tile automatically.
