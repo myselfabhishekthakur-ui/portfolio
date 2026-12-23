@@ -103,7 +103,7 @@ export default function ProjectDetail({ project }: { project: Project }) {
             </div>
           </div>
 
-          <div>
+          <div hidden={project.challenges.length === 0}>
             <h4 className="text-sm font-bold uppercase tracking-wide">Engineering Challenges</h4>
             <div className="mt-4 space-y-4">
               {project.challenges.map((c, i) => (
@@ -154,7 +154,7 @@ export default function ProjectDetail({ project }: { project: Project }) {
             </div>
           </div>
 
-          <div className="rounded-2xl border border-line bg-[#fafafa] p-5">
+          <div hidden={project.learnings.length === 0} className="rounded-2xl border border-line bg-[#fafafa] p-5">
             <h4 className="text-sm font-bold uppercase tracking-wide">Key Learnings</h4>
             <ul className="mt-3 space-y-3 text-sm leading-relaxed text-ink/70">
               {project.learnings.map((l, i) => (
@@ -163,7 +163,7 @@ export default function ProjectDetail({ project }: { project: Project }) {
             </ul>
           </div>
 
-          <div className="rounded-2xl border border-line bg-[#fafafa] p-5">
+          <div hidden={project.roadmap.length === 0} className="rounded-2xl border border-line bg-[#fafafa] p-5">
             <h4 className="text-sm font-bold uppercase tracking-wide">Future Roadmap</h4>
             <ul className="mt-3 space-y-3 text-sm leading-relaxed text-ink/70">
               {project.roadmap.map((r, i) => (
